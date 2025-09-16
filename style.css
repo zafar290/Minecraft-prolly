@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  background: #cbe7ff;
+  font-family: 'Minecraft', 'Minecraftia', 'Arial', sans-serif;
+}
+#popup {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(130,199,187,0.23);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+#popup-box {
+  background: #fcf5e5;
+  border: 3px solid #3b3532;
+  border-radius: 20px;
+  padding: 35px 45px;
+  text-align: center;
+  box-shadow: 0 0 22px #d6b8f9;
+  position: relative;
+}
+.minecraft-text {
+  font-family: 'Minecraft', Arial, sans-serif;
+  font-size: 1.3em;
+  color: #111;
+  margin-bottom: 20px;
+}
+.minecraft-btn {
+  background: #fce073;
+  font-family: 'Minecraft', Arial, sans-serif;
+  border: 2px solid #222;
+  padding: 7px 36px;
+  font-size: 1.2em;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.minecraft-btn:hover {
+  background: #feeaa2;
+}
+#flower-field {
+  width: 95%;
+  height: 135px;
+  background: url('https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/76/Flowers.png') center/cover no-repeat;
+  margin-bottom: 18px;
+  border-radius: 18px;
+}
+#game-container {
+  width: 100vw;
+  height: 100vh;
+  min-height: 530px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://cdn.wallpapersafari.com/35/39/RlwuWb.png') bottom repeat-x;
+}
+#game-canvas {
+  background: #fffbdd;
+  border-radius: 19px;
+  box-shadow: 0 2px 18px #a7b9ff;
+  margin-top: 30px;
+}
